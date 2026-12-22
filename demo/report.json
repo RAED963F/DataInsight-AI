@@ -1,0 +1,455 @@
+{
+  "rows": 90,
+  "column_count": 6,
+  "missing_cells": 9,
+  "duplicate_rows": 0,
+  "columns": [
+    {
+      "name": "month",
+      "missing": 0,
+      "unique": 12,
+      "type": "categorical",
+      "top_values": [
+        {
+          "value": "2026-01",
+          "count": 8
+        },
+        {
+          "value": "2026-02",
+          "count": 8
+        },
+        {
+          "value": "2026-03",
+          "count": 8
+        },
+        {
+          "value": "2026-04",
+          "count": 8
+        },
+        {
+          "value": "2026-05",
+          "count": 8
+        },
+        {
+          "value": "2026-06",
+          "count": 8
+        },
+        {
+          "value": "2026-07",
+          "count": 7
+        },
+        {
+          "value": "2026-08",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "channel",
+      "missing": 0,
+      "unique": 3,
+      "type": "categorical",
+      "top_values": [
+        {
+          "value": "Direct",
+          "count": 30
+        },
+        {
+          "value": "Referral",
+          "count": 30
+        },
+        {
+          "value": "Search",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "missing": 0,
+      "unique": 58,
+      "type": "numeric",
+      "mean": 63.91111111111111,
+      "median": 68.0,
+      "std": 28.931967880393113,
+      "min": 10.0,
+      "max": 109.0,
+      "q1": 41.5,
+      "q3": 89.0,
+      "histogram": [
+        {
+          "range": "10–21",
+          "count": 8
+        },
+        {
+          "range": "21–32",
+          "count": 6
+        },
+        {
+          "range": "32–43",
+          "count": 9
+        },
+        {
+          "range": "43–54",
+          "count": 13
+        },
+        {
+          "range": "54–65",
+          "count": 6
+        },
+        {
+          "range": "65–76",
+          "count": 9
+        },
+        {
+          "range": "76–87",
+          "count": 16
+        },
+        {
+          "range": "87–98",
+          "count": 11
+        },
+        {
+          "range": "98–109",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "revenue",
+      "missing": 0,
+      "unique": 83,
+      "type": "numeric",
+      "mean": 1561.2888888888888,
+      "median": 1564.0,
+      "std": 807.5889114373372,
+      "min": 204.0,
+      "max": 3379.0,
+      "q1": 870.75,
+      "q3": 2145.0,
+      "histogram": [
+        {
+          "range": "204–557",
+          "count": 13
+        },
+        {
+          "range": "557–910",
+          "count": 13
+        },
+        {
+          "range": "910–1.26e+03",
+          "count": 8
+        },
+        {
+          "range": "1.26e+03–1.62e+03",
+          "count": 13
+        },
+        {
+          "range": "1.62e+03–1.97e+03",
+          "count": 11
+        },
+        {
+          "range": "1.97e+03–2.32e+03",
+          "count": 17
+        },
+        {
+          "range": "2.32e+03–2.67e+03",
+          "count": 8
+        },
+        {
+          "range": "2.67e+03–3.03e+03",
+          "count": 2
+        },
+        {
+          "range": "3.03e+03–3.38e+03",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "cost",
+      "missing": 0,
+      "unique": 90,
+      "type": "numeric",
+      "mean": 938.4973333333335,
+      "median": 890.0250000000001,
+      "std": 510.19251518922846,
+      "min": 99.18,
+      "max": 2218.81,
+      "q1": 497.07500000000005,
+      "q3": 1340.5375,
+      "histogram": [
+        {
+          "range": "99.2–335",
+          "count": 13
+        },
+        {
+          "range": "335–570",
+          "count": 13
+        },
+        {
+          "range": "570–806",
+          "count": 10
+        },
+        {
+          "range": "806–1.04e+03",
+          "count": 17
+        },
+        {
+          "range": "1.04e+03–1.28e+03",
+          "count": 10
+        },
+        {
+          "range": "1.28e+03–1.51e+03",
+          "count": 13
+        },
+        {
+          "range": "1.51e+03–1.75e+03",
+          "count": 8
+        },
+        {
+          "range": "1.75e+03–1.98e+03",
+          "count": 4
+        },
+        {
+          "range": "1.98e+03–2.22e+03",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "rating",
+      "missing": 9,
+      "unique": 19,
+      "type": "numeric",
+      "mean": 4.016049382716049,
+      "median": 3.9,
+      "std": 0.4997423509313912,
+      "min": 3.2,
+      "max": 5.0,
+      "q1": 3.6,
+      "q3": 4.4,
+      "histogram": [
+        {
+          "range": "3.2–3.4",
+          "count": 9
+        },
+        {
+          "range": "3.4–3.6",
+          "count": 4
+        },
+        {
+          "range": "3.6–3.8",
+          "count": 24
+        },
+        {
+          "range": "3.8–4",
+          "count": 6
+        },
+        {
+          "range": "4–4.2",
+          "count": 11
+        },
+        {
+          "range": "4.2–4.4",
+          "count": 5
+        },
+        {
+          "range": "4.4–4.6",
+          "count": 5
+        },
+        {
+          "range": "4.6–4.8",
+          "count": 8
+        },
+        {
+          "range": "4.8–5",
+          "count": 9
+        }
+      ]
+    }
+  ],
+  "correlations": [
+    {
+      "a": "revenue",
+      "b": "cost",
+      "pearson_r": 0.95546,
+      "n": 90
+    },
+    {
+      "a": "orders",
+      "b": "revenue",
+      "pearson_r": 0.8746,
+      "n": 90
+    },
+    {
+      "a": "orders",
+      "b": "cost",
+      "pearson_r": 0.84078,
+      "n": 90
+    },
+    {
+      "a": "orders",
+      "b": "rating",
+      "pearson_r": -0.19156,
+      "n": 81
+    },
+    {
+      "a": "cost",
+      "b": "rating",
+      "pearson_r": -0.13157,
+      "n": 81
+    },
+    {
+      "a": "revenue",
+      "b": "rating",
+      "pearson_r": -0.10485,
+      "n": 81
+    }
+  ],
+  "group_by": "channel",
+  "measure": "revenue",
+  "groups": [
+    {
+      "group": "Direct",
+      "count": 30,
+      "mean": 1611.6,
+      "sum": 48348.0
+    },
+    {
+      "group": "Referral",
+      "count": 30,
+      "mean": 1463.7666666666667,
+      "sum": 43913.0
+    },
+    {
+      "group": "Search",
+      "count": 30,
+      "mean": 1608.5,
+      "sum": 48255.0
+    }
+  ],
+  "preview": [
+    [
+      "2026-01",
+      "Direct",
+      "62",
+      "1922",
+      "1177.4",
+      ""
+    ],
+    [
+      "2026-02",
+      "Referral",
+      "24",
+      "480",
+      "270.66",
+      "3.7"
+    ],
+    [
+      "2026-03",
+      "Search",
+      "38",
+      "684",
+      "424.5",
+      "3.4"
+    ],
+    [
+      "2026-04",
+      "Direct",
+      "109",
+      "3379",
+      "2218.81",
+      "3.7"
+    ],
+    [
+      "2026-05",
+      "Referral",
+      "91",
+      "2457",
+      "1541.27",
+      "4.6"
+    ],
+    [
+      "2026-06",
+      "Search",
+      "95",
+      "2375",
+      "1324.03",
+      "3.8"
+    ],
+    [
+      "2026-07",
+      "Direct",
+      "46",
+      "1564",
+      "778.43",
+      "4.1"
+    ],
+    [
+      "2026-08",
+      "Referral",
+      "85",
+      "1530",
+      "812.43",
+      "3.8"
+    ],
+    [
+      "2026-09",
+      "Search",
+      "90",
+      "2160",
+      "994.68",
+      "3.9"
+    ],
+    [
+      "2026-10",
+      "Direct",
+      "71",
+      "2130",
+      "1544.39",
+      "3.5"
+    ],
+    [
+      "2026-11",
+      "Referral",
+      "43",
+      "946",
+      "646.09",
+      "3.3"
+    ],
+    [
+      "2026-12",
+      "Search",
+      "97",
+      "2716",
+      "1800.6",
+      ""
+    ],
+    [
+      "2026-01",
+      "Direct",
+      "104",
+      "2600",
+      "1458.22",
+      "4.0"
+    ],
+    [
+      "2026-02",
+      "Referral",
+      "68",
+      "2244",
+      "1549.68",
+      "3.5"
+    ],
+    [
+      "2026-03",
+      "Search",
+      "71",
+      "2059",
+      "1540.24",
+      "4.5"
+    ]
+  ],
+  "notes": "Blank fields count as missing. Numeric columns require all present values to parse; Pearson correlations are descriptive, not causal. Group results limited to top 30 by count."
+}
